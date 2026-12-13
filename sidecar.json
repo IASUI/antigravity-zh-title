@@ -1,0 +1,9 @@
+{
+  "display_name": "侧边栏中文标题守护",
+  "description": "后台静默监听纯英文会话标题，保护代码标识符后自动翻译为中文并通过官方 ConversationService 写回（零 AI 额度消耗）。",
+  "command": "node",
+  "args": [
+    "worker.mjs"
+  ],
+  "restart_policy": "on-failure"
+}
