@@ -8,8 +8,8 @@
 - **对话界面零痕迹**：不会在聊天窗口产生任何多余消息或工具调用记录。
 - **100% 独立、合规**：完全脱离第三方插件，仅使用 Antigravity 官方 Sidecars 与 `ConversationService` 接口，不修改客户端本体或内部数据库。
 - **代码标识符保护**：自动保护文件名（如 `MapProtoSys.cs`）、下划线变量、帕斯卡/驼峰类名（如 `MailParamFormatter`、`ArmTypeCfgRow`），防止机翻破坏代码名词。
-- **免 API Key 双线路翻译**：主线路 Google 公共翻译接口 + 备用线路 Bing 网页翻译，零配置开箱即用。
-- **跨平台**：支持 Windows、macOS、Linux（需 **Node.js 18+**）。
+- **免 API Key 双线路翻译**：主线路 Google 公共翻译接口 + 备用线路 Bing 网页翻译，自动适配环境变量及 Windows 系统代理，零配置开箱即用。
+- **跨平台**：支持 Windows（自动复用 Antigravity 内置 Node 运行时，无需额外安装 Node.js）、macOS、Linux（需 **Node.js 18+**）。
 
 ---
 
